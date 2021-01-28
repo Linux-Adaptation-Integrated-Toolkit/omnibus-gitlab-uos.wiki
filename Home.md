@@ -1,0 +1,1 @@
+gitlab-omnibus编译踩坑记录
