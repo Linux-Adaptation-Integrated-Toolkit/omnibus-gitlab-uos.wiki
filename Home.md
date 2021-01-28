@@ -1,1 +1,2 @@
-gitlab-omnibus编译踩坑记录
+omnibus-gitlab编译踩坑记录
+在Debian buster/UOS 20的arm64架构系统上编译omnibus-gitlab问题还是挺多的，开这个repo的目的一是分享patch过的代码，二是分享编译过程中的问题，希望大家都能在arm64上顺利搭建gitlab。
